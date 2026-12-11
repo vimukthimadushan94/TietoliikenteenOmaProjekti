@@ -6,7 +6,7 @@ matplotlib.use('Agg')
 import seaborn as sns
 import matplotlib.pyplot as plt
 
-PORT = 'COM9'    
+PORT = 'COM6'    
 BAUDRATE = 115200
 
 labels = ['cp1', 'cp2', 'cp3', 'cp4', 'cp5', 'cp6']
