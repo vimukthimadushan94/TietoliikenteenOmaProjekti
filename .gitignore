@@ -1,2 +1,9 @@
-/ble_bleak/venv/
+BLE_v2/build/
 .vscode/
+confusion_matrix/build/
+ble_bleak/venv/
+ble_server/venv/
+.env
+ble_server/.env
+csv_client/*.csv
+_pycache__/*
